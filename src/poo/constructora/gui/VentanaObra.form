@@ -1,0 +1,225 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Form version="1.3" maxVersion="1.9" type="org.netbeans.modules.form.forminfo.JFrameFormInfo">
+  <Properties>
+    <Property name="defaultCloseOperation" type="int" value="2" />
+    <Property name="title" type="java.lang.String" value="Avance de obra y entrega (RF06)" />
+  </Properties>
+  <SyntheticProperties>
+    <SyntheticProperty name="formSizePolicy" type="int" value="1" />
+    <SyntheticProperty name="generateCenter" type="boolean" value="false" />
+  </SyntheticProperties>
+  <AuxValues>
+    <AuxValue name="FormSettings_autoResourcing" type="java.lang.Integer" value="0" />
+    <AuxValue name="FormSettings_autoSetComponentName" type="java.lang.Boolean" value="false" />
+    <AuxValue name="FormSettings_generateFQN" type="java.lang.Boolean" value="true" />
+    <AuxValue name="FormSettings_generateMnemonicsCode" type="java.lang.Boolean" value="false" />
+    <AuxValue name="FormSettings_i18nAutoMode" type="java.lang.Boolean" value="false" />
+    <AuxValue name="FormSettings_layoutCodeTarget" type="java.lang.Integer" value="1" />
+    <AuxValue name="FormSettings_listenerGenerationStyle" type="java.lang.Integer" value="0" />
+    <AuxValue name="FormSettings_variablesLocal" type="java.lang.Boolean" value="false" />
+    <AuxValue name="FormSettings_variablesModifier" type="java.lang.Integer" value="2" />
+  </AuxValues>
+  <Layout class="org.netbeans.modules.form.compat2.layouts.DesignBorderLayout" />
+  <SubComponents>
+    <Container class="javax.swing.JPanel" name="barra">
+      <Constraints>
+        <Constraint layoutClass="org.netbeans.modules.form.compat2.layouts.DesignBorderLayout" value="org.netbeans.modules.form.compat2.layouts.DesignBorderLayout$BorderConstraintsDescription">
+          <BorderConstraints direction="North" />
+        </Constraint>
+      </Constraints>
+      <Layout class="org.netbeans.modules.form.compat2.layouts.DesignFlowLayout">
+        <Property name="alignment" type="int" value="2" />
+      </Layout>
+      <SubComponents>
+        <Component class="javax.swing.JButton" name="btnActualizarVentana">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Actualizar" />
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JButton" name="btnVolverMenu">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Volver al menú principal" />
+          </Properties>
+        </Component>
+      </SubComponents>
+    </Container>
+    <Container class="javax.swing.JPanel" name="pnl">
+      <Properties>
+        <Property name="border" type="javax.swing.border.Border" editor="org.netbeans.modules.form.editors2.BorderEditor">
+          <Border info="org.netbeans.modules.form.compat2.border.EmptyBorderInfo">
+            <EmptyBorder top="15" left="20" bottom="15" right="20" />
+          </Border>
+        </Property>
+      </Properties>
+      <Constraints>
+        <Constraint layoutClass="org.netbeans.modules.form.compat2.layouts.DesignBorderLayout" value="org.netbeans.modules.form.compat2.layouts.DesignBorderLayout$BorderConstraintsDescription">
+          <BorderConstraints direction="Center" />
+        </Constraint>
+      </Constraints>
+      <Layout class="org.netbeans.modules.form.compat2.layouts.DesignBorderLayout">
+        <Property name="horizontalGap" type="int" value="10" />
+        <Property name="verticalGap" type="int" value="10" />
+      </Layout>
+      <SubComponents>
+        <Container class="javax.swing.JPanel" name="form">
+          <Properties>
+            <Property name="border" type="javax.swing.border.Border" editor="org.netbeans.modules.form.editors2.BorderEditor">
+              <Border info="org.netbeans.modules.form.compat2.border.TitledBorderInfo">
+                <TitledBorder title="Avance ponderado de obra por torre (RF06)" />
+              </Border>
+            </Property>
+          </Properties>
+          <Constraints>
+            <Constraint layoutClass="org.netbeans.modules.form.compat2.layouts.DesignBorderLayout" value="org.netbeans.modules.form.compat2.layouts.DesignBorderLayout$BorderConstraintsDescription">
+              <BorderConstraints direction="North" />
+            </Constraint>
+          </Constraints>
+          <Layout class="org.netbeans.modules.form.compat2.layouts.DesignGridLayout">
+            <Property name="rows" type="int" value="7" />
+            <Property name="columns" type="int" value="2" />
+            <Property name="horizontalGap" type="int" value="10" />
+            <Property name="verticalGap" type="int" value="8" />
+          </Layout>
+          <SubComponents>
+            <Component class="javax.swing.JLabel" name="lbl1">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Proyecto:" />
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JComboBox" name="obraProyectoCombo">
+              <AuxValues>
+                <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;Proyecto&gt;" />
+              </AuxValues>
+            </Component>
+            <Component class="javax.swing.JLabel" name="lbl2">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Torre:" />
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JComboBox" name="torreCombo">
+              <AuxValues>
+                <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;" />
+              </AuxValues>
+            </Component>
+            <Component class="javax.swing.JLabel" name="lbl3">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Estructuras (30%) %:" />
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JTextField" name="txtEstructuras">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="0" />
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JLabel" name="lbl4">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Albañilería (25%) %:" />
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JTextField" name="txtAlbanileria">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="0" />
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JLabel" name="lbl5">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Instalaciones (25%) %:" />
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JTextField" name="txtInstalaciones">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="0" />
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JLabel" name="lbl6">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Acabados (20%) %:" />
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JTextField" name="txtAcabados">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="0" />
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JLabel" name="lblAvance">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Avance ponderado actual: 0.00%" />
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="SansSerif" size="13" style="1" />
+                </Property>
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JButton" name="btnGuardarAvance">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Guardar avance de torre" />
+              </Properties>
+            </Component>
+          </SubComponents>
+        </Container>
+        <Container class="javax.swing.JPanel" name="entregaPanel">
+          <Properties>
+            <Property name="border" type="javax.swing.border.Border" editor="org.netbeans.modules.form.editors2.BorderEditor">
+              <Border info="org.netbeans.modules.form.compat2.border.TitledBorderInfo">
+                <TitledBorder title="Entrega y garantía (100% de avance y saldo cero)" />
+              </Border>
+            </Property>
+          </Properties>
+          <Constraints>
+            <Constraint layoutClass="org.netbeans.modules.form.compat2.layouts.DesignBorderLayout" value="org.netbeans.modules.form.compat2.layouts.DesignBorderLayout$BorderConstraintsDescription">
+              <BorderConstraints direction="Center" />
+            </Constraint>
+          </Constraints>
+          <Layout class="org.netbeans.modules.form.compat2.layouts.DesignGridLayout">
+            <Property name="columns" type="int" value="2" />
+            <Property name="rows" type="int" value="0" />
+            <Property name="horizontalGap" type="int" value="10" />
+            <Property name="verticalGap" type="int" value="8" />
+          </Layout>
+          <SubComponents>
+            <Component class="javax.swing.JLabel" name="lbl7">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Número de contrato:" />
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JTextField" name="txtEntregaContrato">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="CTR-1001" />
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JLabel" name="lbl8">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Detalles de observación de garantía:" />
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JTextField" name="txtGarantiaObservacion">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Ingrese los detalles de la observación de garantía." />
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JButton" name="btnDeliver">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Entregar unidad" />
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JButton" name="btnGuardarObservacion">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Registrar / cerrar observaciones de garantía" />
+                <Property name="text" type="java.lang.String" value="Registrar observación de garantía" />
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JButton" name="cerrarObservacion">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Cerrar observación de garantía" />
+              </Properties>
+            </Component>
+            <Component class="javax.swing.JButton" name="vistaObservacion">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Ver observaciones de garantía" />
+              </Properties>
+            </Component>
+          </SubComponents>
+        </Container>
+      </SubComponents>
+    </Container>
+  </SubComponents>
+</Form>
